@@ -6,6 +6,7 @@ import { NoteList } from '@/components/NoteList';
 import { NoteEditor } from '@/components/NoteEditor';
 import { DatabaseStatusBanner } from '@/components/DatabaseStatusBanner';
 import { AuthSession, INote, NoteSortOption, NoteViewMode } from '@/types';
+import { DRAFT_KEY } from '@/lib/landing-content';
 
 interface NotesWorkspaceProps {
   initialUser: AuthSession;
@@ -157,6 +158,42 @@ export function NotesWorkspace({ initialUser }: NotesWorkspaceProps) {
 
     return () => clearTimeout(timer);
   }, [loadNotes, fetchTags, fetchCounts]);
+
+  useEffect(() => {
+    const raw = sessionStorage.getItem(DRAFT_KEY);
+    if (!raw) return;
+
+    sessionStorage.removeItem(DRAFT_KEY);
+
+    const claimDemoDraft = async () => {
+      try {
+        const draft = JSON.parse(raw) as { title?: unknown; content?: unknown };
+        if (typeof draft.title !== 'string' || typeof draft.content !== 'string') return;
+
+        const res = await fetch('/api/notes', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            title: draft.title,
+            content: draft.content,
+            tags: ['welcome'],
+          }),
+        });
+        const data = await res.json();
+        if (data.success && data.note) {
+          setNotes((prev) => [data.note, ...prev]);
+          setSelectedNote(data.note);
+          setIsMobileEditorOpen(true);
+          fetchCounts();
+          fetchTags();
+        }
+      } catch (error) {
+        console.error('Failed to claim demo draft:', error);
+      }
+    };
+
+    claimDemoDraft();
+  }, [fetchCounts, fetchTags]);
 
   // Handle creating a new note
   const handleCreateNote = async () => {
