@@ -4,6 +4,7 @@ import {
   FileText,
   Pin,
   Archive,
+  BookOpen,
   Plus,
   Tag as TagIcon,
   X,
@@ -62,7 +63,7 @@ export function Sidebar({
       {/* App Header */}
       <div className="p-4 flex items-center justify-between border-b border-slate-200/60 dark:border-slate-800/60">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white shadow-sm">
+          <div className="p-2 rounded-xl bg-linear-to-tr from-blue-600 to-indigo-600 text-white shadow-sm">
             <BookOpen className="w-5 h-5" />
             {/* <Image src={markoIcon} alt="Marko Polo Icon" className='w-5 h-5' /> */}
           </div>

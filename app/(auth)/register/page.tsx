@@ -57,7 +57,7 @@ export default function RegisterPage() {
 
       <div className="w-full max-w-md bg-white dark:bg-slate-900 p-8 rounded-2xl shadow-xl border border-slate-200/80 dark:border-slate-800 space-y-6">
         <div className="text-center space-y-2">
-          <div className="inline-flex p-3 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white shadow-md mb-1">
+          <div className="inline-flex p-3 rounded-2xl bg-linear-to-tr from-blue-600 to-indigo-600 text-white shadow-md mb-1">
             <BookOpen className="w-6 h-6" />
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
@@ -127,7 +127,7 @@ export default function RegisterPage() {
               />
             </div>
             <p className="text-[11px] text-slate-400 mt-1">
-              Minimum 8 characters. Passwords are securely hashed on the server.
+              Minimum 8 characters.
             </p>
           </div>
 
