@@ -12,7 +12,7 @@ import Image from "next/image";
 export function Landing() {
   return (
     <MarketingShell className="landing-page">
-      <section className="py-16 md:py-24">
+      <section className="pt-16 md:pt-24">
         <div className="mb-5 flex flex-wrap gap-2">
           {["#welcome", "#markdown", "#live-preview"].map((tag) => (
             <span

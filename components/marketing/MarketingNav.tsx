@@ -7,7 +7,7 @@ export function MarketingNav() {
   return (
     <nav
       aria-label="Main navigation"
-      className="bg-slate-900 mx-auto my-3 flex h-16 max-w-6xl items-center justify-between px-6 border border-slate-700 rounded-4xl"
+      className="fixed top-0 left-0 right-0 bg-slate-900 mx-auto my-3 flex h-16 max-w-6xl items-center justify-between px-6 border border-slate-700 rounded-4xl z-1"
     >
       <Link
         href="/"
