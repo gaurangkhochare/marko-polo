@@ -95,7 +95,7 @@ export function Sidebar({
             onCreateNote();
             onCloseMobile();
           }}
-          className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium text-sm rounded-xl shadow-xs transition-all active:scale-[0.99]"
+          className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium text-sm rounded-3xl shadow-xs transition-all active:scale-[0.99]"
         >
           <Plus className="w-4 h-4 stroke-[2.5]" />
           <span>New Note</span>
@@ -108,7 +108,7 @@ export function Sidebar({
         <div className="space-y-1">
           <button
             onClick={() => handleNavClick('all')}
-            className={`w-full flex items-center justify-between px-3 py-2 text-sm font-medium rounded-xl transition-colors ${activeView === 'all' && !selectedTag
+            className={`w-full flex items-center justify-between px-3 py-2 text-sm font-medium rounded-3xl transition-colors ${activeView === 'all' && !selectedTag
               ? 'bg-white dark:bg-slate-800 text-blue-600 dark:text-blue-400 shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/50 hover:text-slate-900 dark:hover:text-slate-200'
               }`}
@@ -124,7 +124,7 @@ export function Sidebar({
 
           <button
             onClick={() => handleNavClick('pinned')}
-            className={`w-full flex items-center justify-between px-3 py-2 text-sm font-medium rounded-xl transition-colors ${activeView === 'pinned' && !selectedTag
+            className={`w-full flex items-center justify-between px-3 py-2 text-sm font-medium rounded-3xl transition-colors ${activeView === 'pinned' && !selectedTag
               ? 'bg-white dark:bg-slate-800 text-amber-600 dark:text-amber-400 shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/50 hover:text-slate-900 dark:hover:text-slate-200'
               }`}
@@ -140,7 +140,7 @@ export function Sidebar({
 
           <button
             onClick={() => handleNavClick('archived')}
-            className={`w-full flex items-center justify-between px-3 py-2 text-sm font-medium rounded-xl transition-colors ${activeView === 'archived' && !selectedTag
+            className={`w-full flex items-center justify-between px-3 py-2 text-sm font-medium rounded-3xl transition-colors ${activeView === 'archived' && !selectedTag
               ? 'bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/50 hover:text-slate-900 dark:hover:text-slate-200'
               }`}
@@ -184,7 +184,7 @@ export function Sidebar({
                   <button
                     key={tag}
                     onClick={() => handleTagClick(tag)}
-                    className={`w-full flex items-center gap-2 px-3 py-1.5 text-xs font-medium rounded-lg transition-colors truncate ${isSelected
+                    className={`w-full flex items-center gap-2 px-3 py-1.5 text-xs font-medium rounded-2xl transition-colors truncate ${isSelected
                       ? 'bg-blue-100/70 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300'
                       : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/50 hover:text-slate-900 dark:hover:text-slate-200'
                       }`}

@@ -74,7 +74,7 @@ export function NoteCard({ note, isSelected, onSelect }: NoteCardProps) {
           onSelect(note);
         }
       }}
-      className={`group relative text-left p-3.5 rounded-xl border transition-all cursor-pointer select-none ${
+      className={`group relative text-left p-3.5 rounded-2xl border transition-all cursor-pointer select-none ${
         isSelected
           ? 'bg-blue-50/70 dark:bg-blue-950/30 border-blue-400 dark:border-blue-600 shadow-xs'
           : 'bg-white dark:bg-slate-900/90 border-slate-200 dark:border-slate-800/80 hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-xs'
@@ -95,7 +95,7 @@ export function NoteCard({ note, isSelected, onSelect }: NoteCardProps) {
           {note.isPinned && (
             <span
               title="Pinned note"
-              className="p-1 rounded text-amber-500 bg-amber-50 dark:bg-amber-950/40"
+              className="p-1.5 rounded-xl text-amber-500 bg-amber-50 dark:bg-amber-950/40"
             >
               <Pin className="w-3 h-3 fill-amber-500" />
             </span>
@@ -103,7 +103,7 @@ export function NoteCard({ note, isSelected, onSelect }: NoteCardProps) {
           {note.isArchived && (
             <span
               title="Archived"
-              className="p-1 rounded text-slate-400 bg-slate-100 dark:bg-slate-800"
+              className="p-1.5 rounded-xl text-slate-400 bg-slate-100 dark:bg-slate-800"
             >
               <Archive className="w-3 h-3" />
             </span>
@@ -120,7 +120,7 @@ export function NoteCard({ note, isSelected, onSelect }: NoteCardProps) {
 
         {note.tags && note.tags.length > 0 && (
           <div className="flex items-center gap-1 overflow-hidden">
-            <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-[10px] font-medium truncate max-w-[120px]">
+            <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-[10px] font-medium truncate max-w-30">
               <Tag className="w-2.5 h-2.5 shrink-0" />
               #{note.tags[0]}
             </span>
