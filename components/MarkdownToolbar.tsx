@@ -315,11 +315,11 @@ export function MarkdownToolbar({
       </div>
 
       {/* View Mode Switcher */}
-      <div className="flex items-center gap-1 bg-slate-200/70 dark:bg-slate-800/80 p-0.5 rounded-md">
+      <div className="flex items-center gap-1 bg-slate-200/70 dark:bg-slate-800/80 p-1 rounded-2xl">
         <button
           type="button"
           onClick={() => onViewModeChange('edit')}
-          className={`flex items-center gap-1 px-2 py-1 text-xs font-medium rounded transition-colors cursor-pointer ${
+          className={`flex items-center gap-1 px-2 py-1 text-xs font-medium rounded-xl transition-colors cursor-pointer ${
             viewMode === 'edit'
               ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -332,7 +332,7 @@ export function MarkdownToolbar({
         <button
           type="button"
           onClick={() => onViewModeChange('split')}
-          className={`hidden lg:flex items-center gap-1 px-2 py-1 text-xs font-medium rounded transition-colors cursor-pointer ${
+          className={`hidden lg:flex items-center gap-1 px-2 py-1 text-xs font-medium rounded-xl transition-colors cursor-pointer ${
             viewMode === 'split'
               ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
@@ -345,7 +345,7 @@ export function MarkdownToolbar({
         <button
           type="button"
           onClick={() => onViewModeChange('preview')}
-          className={`flex items-center gap-1 px-2 py-1 text-xs font-medium rounded transition-colors cursor-pointer ${
+          className={`flex items-center gap-1 px-2 py-1 text-xs font-medium rounded-xl transition-colors cursor-pointer ${
             viewMode === 'preview'
               ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-xs'
               : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'

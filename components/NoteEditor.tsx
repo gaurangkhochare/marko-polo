@@ -264,7 +264,7 @@ export function NoteEditor({
             type="button"
             onClick={handleManualSave}
             disabled={saveStatus === 'saving'}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-2xl text-xs font-medium transition-all ${
               saveStatus === 'unsaved'
                 ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-xs cursor-pointer active:scale-95'
                 : saveStatus === 'saving'
@@ -299,7 +299,7 @@ export function NoteEditor({
           <button
             type="button"
             onClick={handleToggleAutosave}
-            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors cursor-pointer select-none ${
+            className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-2xl text-xs font-medium transition-colors cursor-pointer select-none ${
               isAutosave
                 ? 'bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-200'
                 : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:text-slate-800 dark:hover:text-slate-200'
@@ -342,7 +342,7 @@ export function NoteEditor({
           <button
             type="button"
             onClick={handleTogglePin}
-            className={`p-1.5 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
+            className={`p-2 rounded-2xl text-xs font-medium transition-colors cursor-pointer ${
               isPinned
                 ? 'bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300'
                 : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800'
@@ -355,7 +355,7 @@ export function NoteEditor({
           <button
             type="button"
             onClick={handleToggleArchive}
-            className={`p-1.5 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
+            className={`p-2 rounded-2xl text-xs font-medium transition-colors cursor-pointer ${
               isArchived
                 ? 'bg-indigo-100 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300'
                 : 'text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800'
@@ -374,7 +374,7 @@ export function NoteEditor({
           <button
             type="button"
             onClick={() => setIsDeleteDialogOpen(true)}
-            className="p-1.5 text-slate-400 hover:text-red-600 dark:hover:red-400 hover:bg-red-50 dark:hover:bg-red-950/40 rounded-lg transition-colors cursor-pointer"
+            className="p-2 text-slate-400 hover:text-red-600 dark:hover:red-400 hover:bg-red-50 dark:hover:bg-red-950/40 rounded-2xl transition-colors cursor-pointer"
             title="Delete note"
           >
             <Trash2 className="w-4 h-4" />
@@ -398,7 +398,7 @@ export function NoteEditor({
           {tags.map((t) => (
             <span
               key={t}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium"
             >
               <TagIcon className="w-3 h-3 text-slate-400" />
               <span>{t}</span>
@@ -420,7 +420,7 @@ export function NoteEditor({
                 onChange={(e) => setNewTagInput(e.target.value)}
                 onKeyDown={handleAddTag}
                 placeholder="+ tag (press Enter)"
-                className="px-2 py-1 text-xs bg-transparent border border-dashed border-slate-300 dark:border-slate-700 rounded-lg text-slate-700 dark:text-slate-300 placeholder:text-slate-400 focus:outline-hidden focus:border-blue-500"
+                className="px-2 py-1 text-xs bg-transparent border border-dashed border-slate-300 dark:border-slate-700 rounded-xl text-slate-700 dark:text-slate-300 placeholder:text-slate-400 focus:outline-hidden focus:border-blue-500"
               />
             </div>
           )}

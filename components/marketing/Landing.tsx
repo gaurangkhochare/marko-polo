@@ -22,10 +22,7 @@ export function Landing() {
             </span>
           ))}
         </div>
-        <MdHeading level={1}>
-          Notes that render{" "}
-          <span className="font-serif italic">as you write.</span>
-        </MdHeading>
+        <MdHeading level={1}>Notes that render as you write.</MdHeading>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-300 md:text-xl">
           A multi-user Markdown workspace with live preview, autosave, tags and
           search. Type on the left, watch it appear on the right.

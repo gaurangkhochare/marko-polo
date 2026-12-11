@@ -25,14 +25,19 @@ export function MarketingNav() {
         >
           Mobile
         </Link>
-        <ThemeToggle className="text-slate-400 hover:bg-slate-800 hover:text-slate-100" />
-        <SaveStatus state="saved" />
+        <Link
+          href="/login"
+          className="rounded-3xl bg-blue-600 px-3 py-2 text-sm font-semibold text-white hover:bg-blue-700 sm:px-4"
+        >
+          Login
+        </Link>
         <Link
           href="/register"
           className="rounded-3xl bg-blue-600 px-3 py-2 text-sm font-semibold text-white hover:bg-blue-700 sm:px-4"
         >
           Get started
         </Link>
+        <ThemeToggle className="text-slate-400 hover:bg-slate-800 hover:text-slate-100" />
       </div>
     </nav>
   );
