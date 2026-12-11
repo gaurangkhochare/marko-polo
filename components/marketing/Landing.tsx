@@ -7,6 +7,7 @@ import { HeroDemo } from "./HeroDemo";
 import { VaultSection } from "./VaultSection";
 import { Manifest } from "./Manifest";
 import { CheckboxCta } from "./CheckboxCta";
+import Image from "next/image";
 
 export function Landing() {
   return (
@@ -82,15 +83,9 @@ export function Landing() {
         <MdHeading level={2} id="manifest-h">
           Built in the open
         </MdHeading>
-        <div className="mt-8 grid gap-10 lg:grid-cols-[1fr_220px]">
+        <div className="mt-8 grid gap-10 lg:grid-cols-[1fr_300px]">
           <Manifest />
-          <div className="rounded-2xl border border-slate-800 bg-slate-900 p-5">
-            <Tags className="h-5 w-5 text-blue-400" />
-            <p className="mt-4 text-sm text-slate-300">
-              The app and this page use the same Markdown preview and design
-              palette.
-            </p>
-          </div>
+          <Image src="/marko-icon.png" alt="Marko Polo Logo" width={1024} height={1024} />
         </div>
       </section>
       <Divider />

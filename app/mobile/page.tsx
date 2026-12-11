@@ -18,18 +18,21 @@ export const metadata: Metadata = {
 
 const SCREENS = [
   {
-    src: "/mobile/list.svg",
-    alt: "Placeholder for the notes list screen",
+    src: "/mobile/list.jpg",
+    lightSrc: "/mobile/list-light.jpg",
+    alt: "Mobile notes list showing search, sorting and note cards",
     caption: "Your notes, tags and filters",
   },
   {
-    src: "/mobile/editor.svg",
-    alt: "Placeholder for the Markdown editor screen",
+    src: "/mobile/editor.jpg",
+    lightSrc: "/mobile/editor-light.jpg",
+    alt: "Mobile Markdown editor showing note tags, formatting tools and note content",
     caption: "Write in a focused editor",
   },
   {
-    src: "/mobile/preview.svg",
-    alt: "Placeholder for the Markdown preview screen",
+    src: "/mobile/preview.jpg",
+    lightSrc: "/mobile/preview-light.jpg",
+    alt: "Mobile Markdown preview showing formatted note content",
     caption: "Review the rendered note",
   },
 ];
@@ -94,16 +97,12 @@ export default function MobilePage() {
           The mobile experience
         </MdHeading>
         <div className="mt-8 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4 md:grid md:grid-cols-3 md:overflow-visible">
-          {SCREENS.map((screen, i) => (
+          {SCREENS.map((screen) => (
             <figure
               key={screen.src}
               className="w-65 shrink-0 snap-center md:w-auto"
             >
-              <PhoneFrame
-                src={screen.src}
-                alt={screen.alt}
-                priority={i === 0}
-              />
+              <PhoneFrame src={screen.src} lightSrc={screen.lightSrc} alt={screen.alt} />
               <figcaption className="mt-4 text-center text-sm text-slate-300">
                 {screen.caption}
               </figcaption>
