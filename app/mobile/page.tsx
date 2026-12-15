@@ -40,7 +40,7 @@ const SCREENS = [
 export default function MobilePage() {
   return (
     <MarketingShell className="mobile-page">
-      <section className="pt-16 md:pt-24">
+      <section className="mt-4 pt-20 md:pt-24">
         <div className="mb-5 flex items-center gap-2">
           <span className="rounded-full border border-slate-800 bg-slate-900 px-3 py-1 font-mono text-xs text-slate-400">
             #mobile
